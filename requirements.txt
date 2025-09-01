@@ -1,0 +1,7 @@
+pandas
+numpy
+matplotlib
+rasterio
+scikit-learn
+joblib
+sentinelhub
