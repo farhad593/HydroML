@@ -108,7 +108,7 @@ python forecast_visualize.py
 
 ## Authors
 
-This project was ceated by Farhad Sulaymanli, Muzwanele wanele Ncube and Tarek Ammar. Our joint technical report is under Reports/hydroml.pdf. Our individual reports are
+This project was ceated by Farhad Sulaymanli, Muzwanele Ncube and Tarek Ammar. Our joint technical report is under Reports/hydroml.pdf. Our individual reports are
 under Reports/ abbreviation of our names (FS, MN and TA) .pdf
 
 The final presentation is also under Reports/PresentationHydroMl.pptx
